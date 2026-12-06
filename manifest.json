@@ -1,0 +1,9 @@
+{
+  "name": "LASH Isa",
+  "short_name": "LASH Isa",
+  "display": "standalone",
+  "background_color": "#FFF7F9",
+  "theme_color": "#C65D7B",
+  "start_url": "/",
+  "icons": [{ "src": "https://cdn-icons-png.flaticon.com/512/1940/1940953.png", "sizes": "512x512", "type": "image/png" }]
+}
