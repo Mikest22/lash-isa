@@ -2,6 +2,13 @@
 <html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LASH Isa</title>
 <link rel="manifest" href="/manifest.json"><meta name="theme-color" content="#C65D7B">
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+<script>
+window.OneSignalDeferred = window.OneSignalDeferred || [];
+OneSignalDeferred.push(async function(OneSignal) {
+  await OneSignal.init({ appId: "2eff44c8-ce01-4f84-9f0c-45c7ba091c07" });
+});
+</script>
 <style>*{box-sizing:border-box;font-family:Arial}body{margin:0;background:#FFF7F9;color:#3A2230}header{background:linear-gradient(135deg,#FFD6E7,#FADCE3,#E8D5F5);padding:22px 16px;text-align:center}header h1{margin:0;color:#C65D7B;font-size:34px;letter-spacing:.5px}header p{margin:6px 0 0;font-size:13px}nav{display:flex;gap:8px;padding:12px;background:#fff;position:sticky;top:0;z-index:10}nav button{flex:1;border:0;padding:13px;border-radius:24px;background:#FADCE3;font-weight:bold;color:#C65D7B;font-size:14px}nav button.act{background:#C65D7B;color:#fff;box-shadow:0 4px 12px #C65D7B55}.card{background:#fff;border-radius:22px;padding:18px;margin:14px;box-shadow:0 8px 22px #C65D7B18;border:1px solid #FADCE3}h2{color:#2B1A22;margin:0 0 10px;font-size:22px}label{display:block;margin-top:12px;font-size:14px;font-weight:bold}input,select,textarea{width:100%;padding:13px;border:1.5px solid #F3C6D5;border-radius:14px;margin-top:5px;font-size:15px;background:#FFF9FB}.big{width:100%;background:#C65D7B;color:#fff;border:0;padding:15px;border-radius:14px;font-weight:bold;font-size:16px;margin-top:14px}.small{background:#fff;border:1.5px solid #C65D7B;color:#C65D7B;padding:8px 12px;border-radius:20px;margin:4px 4px 0 0;font-weight:bold}.badge{background:#FADCE3;padding:5px 9px;border-radius:20px;font-size:12px;font-weight:bold;color:#8A3A52}.hidden{display:none}.serv{border:1px solid #FADCE3;border-radius:14px;padding:11px;margin-top:8px;background:#FFF9FB}</style></head>
 <body><header><h1>🎀 LASH Isa 🎀</h1><p>Av. Coahuila #11 • 868 351 4510 • PIN inicial 1234</p></header>
 <nav><button id="b1" class="act" onclick="ver('clienta',this)">Vista Clienta</button><button id="b2" onclick="pedirPin(this)">Vista Dueña</button></nav>
